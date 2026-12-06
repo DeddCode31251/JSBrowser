@@ -8,7 +8,7 @@ https://deddcode31251.github.io/JSBrowser/
 - +4h of coding
   
 # License
-MIT
+Under License
 
 # Author 
-Deadcode
+Mark Richard
